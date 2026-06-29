@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Nadira Wulan Syifani</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: radial-gradient(circle at top, #ffd1dc, #ff8fab, #7b2c50);
+      overflow-x: hidden;
+      color: white;
+    }
+
+    .container {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 28px;
+      text-align: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    .card {
+      max-width: 760px;
+      width: 100%;
+      padding: 42px 28px;
+      border-radius: 30px;
+      background: rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(18px);
+      box-shadow: 0 25px 70px rgba(0, 0, 0, 0.25);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      animation: fadeIn 1.4s ease;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 9px 18px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.24);
+      margin-bottom: 22px;
+      font-size: 14px;
+      letter-spacing: 1px;
+    }
+
+    h1 {
+      font-size: clamp(36px, 8vw, 74px);
+      line-height: 1.05;
+      margin-bottom: 12px;
+      text-shadow: 0 8px 28px rgba(0,0,0,0.25);
+    }
+
+    h2 {
+      font-size: clamp(24px, 5vw, 42px);
+      font-weight: 600;
+      margin-bottom: 26px;
+      color: #fff1f5;
+    }
+
+    p {
+      font-size: clamp(16px, 3vw, 20px);
+      line-height: 1.8;
+      color: #fff7fa;
+      margin-bottom: 20px;
+    }
+
+    .name {
+      color: #ffe5ec;
+      font-weight: 800;
+      text-shadow: 0 5px 20px rgba(255, 255, 255, 0.35);
+    }
+
+    button {
+      margin-top: 16px;
+      border: none;
+      padding: 15px 28px;
+      border-radius: 999px;
+      background: white;
+      color: #b5175d;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 14px 30px rgba(0,0,0,0.22);
+      transition: 0.25s ease;
+    }
+
+    button:hover {
+      transform: translateY(-3px) scale(1.03);
+      box-shadow: 0 18px 36px rgba(0,0,0,0.3);
+    }
+
+    .surprise {
+      max-height: 0;
+      opacity: 0;
+      overflow: hidden;
+      transition: 0.8s ease;
+      margin-top: 20px;
+      font-size: 18px;
+    }
+
+    .surprise.show {
+      max-height: 300px;
+      opacity: 1;
+    }
+
+    .heart {
+      position: fixed;
+      bottom: -20px;
+      font-size: 22px;
+      animation: floatUp linear infinite;
+      opacity: 0.8;
+      z-index: 1;
+    }
+
+    .confetti {
+      position: fixed;
+      top: -10px;
+      width: 10px;
+      height: 16px;
+      border-radius: 3px;
+      animation: confettiFall linear infinite;
+      z-index: 0;
+    }
+
+    .footer {
+      margin-top: 26px;
+      font-size: 14px;
+      opacity: 0.85;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(28px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes floatUp {
+      from {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+      }
+      15% {
+        opacity: 0.9;
+      }
+      to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+
+    @keyframes confettiFall {
+      to {
+        transform: translateY(110vh) rotate(720deg);
+      }
+    }
+
+    @media (max-width: 480px) {
+      .card {
+        padding: 34px 20px;
+        border-radius: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <main class="card">
+      <div class="badge">A little birthday gift for you</div>
+      <h1>Happy Birthday</h1>
+      <h2 class="name">Nadira Wulan Syifani</h2>
+
+      <p>
+        Di hari spesial ini, aku cuma ingin bilang bahwa kamu adalah salah satu alasan
+        kenapa dunia terasa lebih indah. Senyummu, caramu hadir, dan semua hal kecil
+        tentangmu selalu punya tempat yang manis di hati.
+      </p>
+
+      <p>
+        Semoga umur barumu dipenuhi kebahagiaan, kesehatan, cinta, dan semua hal baik
+        yang selama ini kamu impikan. Tetap jadi Nadira yang lembut, kuat, dan selalu
+        membawa hangat untuk orang-orang di sekitarmu.
+      </p>
+
+      <button onclick="showSurprise()">Klik untuk surprise 💝</button>
+
+      <div id="surprise" class="surprise">
+        <p>
+          Untuk Nadira, semoga setiap langkahmu selalu dimudahkan.
+          Dan semoga aku bisa terus menjadi bagian kecil dari cerita bahagiamu.
+          Selamat ulang tahun, cantik. 🤍
+        </p>
+      </div>
+
+      <div class="footer">Made with love ✨</div>
+    </main>
+  </div>
+
+  <script>
+    function showSurprise() {
+      document.getElementById('surprise').classList.add('show');
+      createManyHearts();
+    }
+
+    function createHeart() {
+      const heart = document.createElement('div');
+      heart.className = 'heart';
+      heart.innerHTML = ['❤️','💕','💖','💗','🤍'][Math.floor(Math.random() * 5)];
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.animationDuration = (4 + Math.random() * 5) + 's';
+      heart.style.fontSize = (16 + Math.random() * 24) + 'px';
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 9000);
+    }
+
+    function createManyHearts() {
+      for (let i = 0; i < 28; i++) {
+        setTimeout(createHeart, i * 90);
+      }
+    }
+
+    function createConfetti() {
+      const confetti = document.createElement('div');
+      confetti.className = 'confetti';
+      const colors = ['#fff', '#ffd1dc', '#ff4d8d', '#ffafcc', '#ffc8dd'];
+      confetti.style.background = colors[Math.floor(Math.random() * colors.length)];
+      confetti.style.left = Math.random() * 100 + 'vw';
+      confetti.style.animationDuration = (3 + Math.random() * 4) + 's';
+      confetti.style.opacity = Math.random();
+      document.body.appendChild(confetti);
+      setTimeout(() => confetti.remove(), 7000);
+    }
+
+    setInterval(createHeart, 550);
+    setInterval(createConfetti, 180);
+  </script>
+</body>
+</html>
